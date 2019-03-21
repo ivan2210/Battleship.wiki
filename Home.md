@@ -6,6 +6,8 @@
 ## Gameplay Overview
 Battleship is a two player game where you need to guess where your opponent ships are. Players take turns calling "shots" to guess where their opponent ships are to destroy them. Players will need to get all their opponent's ship destroyed in order to win the game.
 ## Game screens and flow
+![GameFlow](https://user-images.githubusercontent.com/48540009/54736864-295d7f80-4be8-11e9-9025-370321c8055b.PNG)
+
 
 
 
