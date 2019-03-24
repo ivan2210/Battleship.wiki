@@ -8,6 +8,7 @@ Battleship is a two player game where you need to guess where your opponent ship
 ## Game screens and flow
 ### Battleship Game flow
 ![GameFlow](https://user-images.githubusercontent.com/48540009/54736864-295d7f80-4be8-11e9-9025-370321c8055b.PNG)
+### Start Program Screen
 
 
 
