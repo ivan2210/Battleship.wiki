@@ -2,7 +2,8 @@
 ## Team Member
 1. John Ang
 2. Chong Cheng
-3. Ivan Chandra
+3. Ivan Chandra  
+Game Title: Battleship
 ## Gameplay Overview
 Battleship is a two player game where you need to guess where your opponent ships are. Players take turns calling "shots" to guess where their opponent ships are to destroy them. Players will need to get all their opponent's ship destroyed in order to win the game.
 ## Game screens and flow
@@ -24,15 +25,7 @@ Battleship is a two player game where you need to guess where your opponent ship
 ![](https://user-images.githubusercontent.com/48543696/54882154-27b6e480-4e92-11e9-81c5-80cb43e407c4.PNG)
 ### Option
 ![](https://user-images.githubusercontent.com/48543696/54882163-38675a80-4e92-11e9-91db-eec046c491cf.PNG)
-
-
-
-
-
-
-
-
-
-
-
-
+## Assets
+1. Images for UI
+2. Sound to add interactivity
+3. Codes for the game
