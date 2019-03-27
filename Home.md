@@ -42,21 +42,22 @@ The game play screen after setting up your ship.
 Letting players know that they have won the game.
 ## Gameplay
 1. The game starts by having the player placing all of his/her given ships on a 10x10 grid. The ships cannot overlap each other. These are the ships that the player will be given:
+
 ![ships table](https://github.com/ivan2210/Battleship/issues/10#issue-425855137)
 
 2. After the ships have been placed, player will first choose a target square in the opponent(computer)’s grid which is to be shot at. 
 
 3. If it is a "miss" (the targeted square is not occupied by a ship), the targeted square will be filled in blue; if a it is a "hit"(the targeted square is occupied by a ship) the targeted square will be filled in red.
 
-4.Next it will be the computer’s turn to attack. The computer will choose a square in the player’s grid by random. The shots taken by the computer will be displayed in the secondary grid (smaller grid) as a record.
+4. Next it will be the computer’s turn to attack. The computer will choose a square in the player’s grid by random. The shots taken by the computer will be displayed in the secondary grid (smaller grid) as a record.
 
-5.When all the squares of a ship on either side have been hit, the game will announce the sinking of either the Carrier, the Battleship, the Cruiser, the Destroyer, or the Submarine.
+5. When all the squares of a ship on either side have been hit, the game will announce the sinking of either the Carrier, the Battleship, the Cruiser, the Destroyer, or the Submarine.
 
-6.Step 2-5 will repeat until all the ships of either side have been shot down. However, the squares that have already been shot will not be selectable again in the process. 
+6. Step 2-5 will repeat until all the ships of either side have been shot down. However, the squares that have already been shot will not be selectable again in the process. 
 
-7.The player will win if all the computer’s ship has been shot down first and the player will lose if all of his/her ship have been shot down first.
+7. The player will win if all the computer’s ship has been shot down first and the player will lose if all of his/her ship have been shot down first.
 
-8.The high score will be determined by the number of attempts taken by the players. Less attempts will lead to higher score.
+8. The high score will be determined by the number of attempts taken by the players. Less attempts will lead to higher score.
 
 ## Assets
 1. Images for UI
