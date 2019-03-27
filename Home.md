@@ -43,7 +43,6 @@ Letting players know that they have won the game.
 ## Gameplay
 1. The game starts by having the player placing all of his/her given ships on a 10x10 grid. The ships cannot overlap each other. These are the ships that the player will be given:
 ![Ship Table](https://user-images.githubusercontent.com/48541041/55065890-a6d93200-50b7-11e9-80ee-3b5aa80a0ed4.PNG)
-![](https://github.com/ivan2210/Battleship/issues/11#issue-425857305)
 
 2. After the ships have been placed, player will first choose a target square in the opponent(computer)’s grid which is to be shot at. 
 
