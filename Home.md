@@ -29,3 +29,5 @@ Battleship is a two player game where you need to guess where your opponent ship
 1. Images for UI
 2. Sound to add interactivity
 3. Codes for the game
+4. Game Design
+5. Documentations
