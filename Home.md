@@ -25,7 +25,7 @@ Battleship is a two player game where you need to guess where your opponent ship
 ![](https://user-images.githubusercontent.com/48543696/54882154-27b6e480-4e92-11e9-81c5-80cb43e407c4.PNG)
 ### Option
 ![](https://user-images.githubusercontent.com/48543696/54882163-38675a80-4e92-11e9-91db-eec046c491cf.PNG)
-## Game interface
+## User interface
 ### Start Program Screen
 The first interaction with player when the program Is started.
 ### Main Menu Screen
