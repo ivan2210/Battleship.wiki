@@ -25,6 +25,21 @@ Battleship is a two player game where you need to guess where your opponent ship
 ![](https://user-images.githubusercontent.com/48543696/54882154-27b6e480-4e92-11e9-81c5-80cb43e407c4.PNG)
 ### Option
 ![](https://user-images.githubusercontent.com/48543696/54882163-38675a80-4e92-11e9-91db-eec046c491cf.PNG)
+## Game interface
+### Start Program Screen
+The first interaction with player when the program Is started.
+### Main Menu Screen
+The main menu is for player to proceed to the next step by selecting the option that they want for example start the game or option.
+### Options Screen
+To changes settings of the games.
+### View Scores Screen
+To view the high scores of all the previous results.
+### Set up Ship Screen
+before the gameplay, player will need to set up where they want to place their ship to start the game.
+### Gameplay Screen
+The game play screen after setting up your ship.
+### Victory Screen
+Letting players know that they have won the game.
 ## Assets
 1. Images for UI
 2. Sound to add interactivity
